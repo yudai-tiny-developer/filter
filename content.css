@@ -487,3 +487,7 @@ ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer:has(yt-lockup
 ytd-app:has(ytd-browse[filter-menu="true"][page-subtype="subscriptions"][role="main"]) div#frosted-glass {
     height: 112px !important;
 }
+
+ytd-guide-collapsible-section-entry-renderer:has(button#expander-collapser-button:not([aria-expanded="true"])) form.filter-sidebar-channels{
+    display: none !important;
+}
