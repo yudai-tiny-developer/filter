@@ -2105,7 +2105,7 @@ function main(app, common, lang) {
             // sidebar channels
             case 'YTD-GUIDE-ENTRY-RENDERER':
                 const parent = searchParentNode(node, 'YTD-GUIDE-SECTION-RENDERER');
-                updatePopupVisibility([...parent.querySelectorAll('div#section-items')]);
+                updatePopupVisibility([...parent.querySelectorAll('ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/subscriptions"]) div#section-items')]);
                 break;
 
             case 'DIV':
