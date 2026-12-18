@@ -2105,7 +2105,7 @@ function main(app, common, lang) {
             // sidebar channels
             case 'YTD-GUIDE-ENTRY-RENDERER':
                 const parent = searchParentNode(node, 'YTD-GUIDE-SECTION-RENDERER');
-                updatePopupVisibility([...parent.querySelectorAll('div#items')]);
+                updatePopupVisibility([...parent.querySelectorAll('div#section-items')]);
                 break;
 
             case 'DIV':
@@ -2441,7 +2441,7 @@ function main(app, common, lang) {
         }
 
         // Sidebar Subscriptions
-        for (const items of node.querySelectorAll('div#items:has(a#endpoint[href="/feed/subscriptions"])')) {
+        for (const items of node.querySelectorAll('ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/subscriptions"]) div#section-items')) {
             const parent = items.parentNode;
             if (parent) {
                 const existsMenu = parent.querySelector('form.filter-popup.filter-sidebar-channels');
